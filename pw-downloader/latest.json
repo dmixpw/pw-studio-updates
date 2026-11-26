@@ -1,8 +1,8 @@
 {
-  "version": "1.9.7",
-  "notes": "Thumbnails on the player's bar now show in Premiere.",
+  "version": "1.9.8",
+  "notes": "Long YouTube videos download as one normal file again (no more 'Windows would not let the file be written there').",
   "url": "",
-  "pack": "pw-downloader-1.9.7.pwpack",
+  "pack": "pw-downloader-1.9.8.pwpack",
   "minBuiltin": "1.9.2",
-  "released": "2026-11-15"
+  "released": "2026-11-26"
 }
