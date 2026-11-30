@@ -1,8 +1,8 @@
 {
-  "version": "1.9.8",
-  "notes": "Long YouTube videos download as one normal file again (no more 'Windows would not let the file be written there').",
+  "version": "1.9.9",
+  "notes": "Usage report: records the piece downloaded (start, end, length), when it started and the panel session. Nothing changes in the panel.",
   "url": "",
-  "pack": "pw-downloader-1.9.8.pwpack",
+  "pack": "pw-downloader-1.9.9.pwpack",
   "minBuiltin": "1.9.2",
-  "released": "2026-11-26"
+  "released": "2026-11-30"
 }
