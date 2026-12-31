@@ -1,8 +1,8 @@
 {
-  "version": "1.11.1",
-  "notes": "PW Studio 1.11.1: Silence & cut on long lectures in seconds (with fades); Video QA about 3x faster on long videos; PW Grade Beauty about 6x faster, grain over the whole edit; Captions: Enter puts a fixed caption or title on the timeline, Bold / ALL CAPS words, 4 new looks.",
+  "version": "1.11.2",
+  "notes": "PW Studio 1.11.2: Captions and the other tools on Home open again (after 1.11.1 they opened the start tool). With 1.11.1: Silence & cut in seconds, faster Video QA, faster Beauty, grain over the whole edit, Captions Enter-to-update, Bold / ALL CAPS words, 4 new looks.",
   "url": "",
-  "pack": "pw-studio-1.11.1.pwpack",
+  "pack": "pw-studio-1.11.2.pwpack",
   "minBuiltin": "1.11.0",
   "released": "2026-12-31"
 }
