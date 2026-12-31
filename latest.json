@@ -1,8 +1,8 @@
 {
-  "version": "1.10.0",
-  "notes": "New: PW Toolkit (adjustment layers, stagger, close gaps, fill/fit, freeze, animations, transitions, auto zoom, silence cut, tracking, timeline check) and PW Grade (balance, looks, skin, beauty, cinematic; one PW Grade layer). Split is retired.",
+  "version": "1.11.1",
+  "notes": "PW Studio 1.11.1: Silence & cut on long lectures in seconds (with fades); Video QA about 3x faster on long videos; PW Grade Beauty about 6x faster, grain over the whole edit; Captions: Enter puts a fixed caption or title on the timeline, Bold / ALL CAPS words, 4 new looks.",
   "url": "",
-  "pack": "pw-studio-1.10.0.pwpack",
-  "minBuiltin": "1.8.0",
-  "released": "2026-12-15"
+  "pack": "pw-studio-1.11.1.pwpack",
+  "minBuiltin": "1.11.0",
+  "released": "2026-12-31"
 }
